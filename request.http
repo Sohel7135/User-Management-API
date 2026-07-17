@@ -1,0 +1,3 @@
+###
+Authorization: "Bearer valid-token"
+GET https://localhost:5001/api/users/1
